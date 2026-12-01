@@ -158,4 +158,4 @@ Ouvrez une [issue GitHub](https://github.com/Marlboro62/lumieres-card/issues), a
 
 ## Licence
 
-MIT
+[MIT](LICENSE) © 2026 Marlboro62
