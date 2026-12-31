@@ -29,7 +29,6 @@
 # Carte Lumières
 
 [![Release](https://img.shields.io/github/v/release/Marlboro62/lumieres-card)](https://github.com/Marlboro62/lumieres-card/releases)
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Licence](https://img.shields.io/github/license/Marlboro62/lumieres-card)](LICENSE)
 [![Home Assistant 2025.1+](https://img.shields.io/badge/Home%20Assistant-2025.1%2B-41BDF5.svg)](https://www.home-assistant.io/)
@@ -64,16 +63,14 @@
 
 ## Installation
 
-### Avec HACS
+### Avec le Marketplace
 
 La carte fait partie du catalogue par défaut : aucun dépôt à ajouter.
 
 [![Ouvrir dans Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Marlboro62&repository=lumieres-card&category=plugin)
 
-1. Ouvrez **Paramètres › Marketplace** (ou HACS avant Home Assistant 2026.11), ou utilisez le bouton ci-dessus.
+1. Ouvrez **Paramètres › Marketplace** (appelé HACS avant la version 2026.11), ou utilisez le bouton ci-dessus.
 2. Cherchez **Carte Lumières**, téléchargez-la, puis rechargez la page (**Ctrl+F5**).
-
-Si la carte n'apparaît pas encore dans la recherche, ajoutez-la à la main : menu **⋮** → **Dépôts personnalisés**, adresse `https://github.com/Marlboro62/lumieres-card`, type **Tableau de bord** (Dashboard), puis reprenez l'étape 2.
 
 ### Manuellement
 
